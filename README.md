@@ -149,6 +149,7 @@
 
 ## Sound Apps
 * [calm](https://www.tones.fm/tones/calm)
+* [CutVocals.online](https://cutvocals.online)
 
 ## Sound Libraries
 * [danigb/tonal](https://github.com/danigb/tonal)
